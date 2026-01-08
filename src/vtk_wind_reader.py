@@ -367,8 +367,8 @@ def main():
     # 检查参数
     if not test_mode and not input_file:
         print("错误：请指定输入VTK文件路径或使用--test参数")
-        print("使用方法：python -m vtk_wind_reader input.vtk [output_dir]")
-        print("或：python -m vtk_wind_reader --test [output_dir]")
+        print("使用方法：python -m vtk-wind-reader input.vtk [output_dir]")
+        print("或：python -m vtk-wind-reader --test [output_dir]")
         sys.exit(1)
     
     # 解析分辨率参数
