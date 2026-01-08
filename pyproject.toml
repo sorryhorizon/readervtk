@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vtk-wind-reader"
+version = "0.1.0"
+description = "VTK风场垂直层可视化脚本"
+authors = [
+  { name = "Your Name", email = "your.email@example.com" },
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = [
+    "numpy>=1.20",
+    "pyvista>=0.34",
+    "matplotlib>=3.5",
+    "scipy>=1.7",
+]
+
+[project.scripts]
+vtk-wind-reader = "vtk_wind_reader:main"
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0",
+    "pytest-cov>=3.0",
+]
+dev = [
+    "black>=22.0",
+    "isort>=5.0",
+    "flake8>=4.0",
+]

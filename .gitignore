@@ -1,0 +1,4 @@
+__pycache__/
+vtk_wind_reader.egg-info/
+*.png
+
